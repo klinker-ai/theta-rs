@@ -6,6 +6,6 @@ optionally refine the latents with Burn autodiff.
 
 The workspace README covers the checkpoint format, CLI and measured results:
 
-<https://github.com/lu-zero/theta-rs>
+<https://github.com/klinker-ai/theta-rs>
 
 Licensed MIT OR Apache-2.0.
